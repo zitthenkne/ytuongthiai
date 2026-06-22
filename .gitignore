@@ -1,0 +1,6 @@
+# Obsidian files to ignore
+.obsidian/workspace
+.obsidian/workspace-mobile
+.obsidian/cache/
+*.sync-conflict-*
+.DS_Store
